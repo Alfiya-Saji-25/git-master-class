@@ -1,0 +1,20 @@
+command for listing configuration 
+        >git config --list
+
+command for adding user name
+    >git config --global user.name "username"
+
+command for adding user email
+        >git config --global user.email "user123@gmail.com"
+
+command for initializing
+       >git init 
+
+commands for listing untracked files
+     >git status
+
+command for adding all untracked files to staging area
+     >git add -A 
+
+command for adding all staged files to local respository
+       >git commit -m "commit message"
